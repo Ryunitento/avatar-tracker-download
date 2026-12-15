@@ -5,19 +5,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Avatar Tracker</title>
+    <title>Avatar Tracker - Download</title>
 
     <style>
         * {
+            margin: 0;
+            padding: 0;
             box-sizing: border-box;
         }
 
         body {
-            margin: 0;
-            min-height: 100vh;
-            background: #0f172a;
-            color: white;
             font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #101827, #243b55);
+            color: white;
+            min-height: 100vh;
             display: flex;
             justify-content: center;
             align-items: center;
@@ -26,56 +27,60 @@
 
         .container {
             width: 100%;
-            max-width: 430px;
+            max-width: 420px;
             background: #1e293b;
             padding: 35px 25px;
-            border-radius: 22px;
+            border-radius: 20px;
             text-align: center;
-            border: 1px solid #334155;
+            box-shadow: 0 10px 35px rgba(0,0,0,0.35);
         }
 
         .logo {
-            font-size: 65px;
+            font-size: 55px;
             margin-bottom: 15px;
         }
 
         h1 {
-            color: #60a5fa;
-            font-size: 30px;
+            font-size: 27px;
+            margin-bottom: 10px;
         }
 
-        p {
+        .description {
             color: #cbd5e1;
+            font-size: 14px;
             line-height: 1.7;
-        }
-
-        .version {
-            color: #94a3b8;
-            font-size: 13px;
-            margin: 20px 0;
+            margin-bottom: 25px;
         }
 
         .download {
             display: block;
             width: 100%;
-            padding: 17px;
-            background: #2563eb;
-            color: white;
+            padding: 16px;
+            background: #22c55e;
+            color: #ffffff;
             text-decoration: none;
-            font-weight: bold;
             font-size: 17px;
+            font-weight: bold;
             border-radius: 12px;
-            margin-top: 25px;
+            transition: 0.2s;
         }
 
         .download:hover {
-            background: #1d4ed8;
+            background: #16a34a;
+            transform: translateY(-2px);
         }
 
-        .note {
-            font-size: 12px;
+        .info {
+            margin-top: 22px;
             color: #94a3b8;
+            font-size: 12px;
+            line-height: 1.8;
+        }
+
+        footer {
             margin-top: 25px;
+            color: #64748b;
+            font-size: 11px;
         }
     </style>
 </head>
@@ -86,30 +91,29 @@
 
         <div class="logo">📱</div>
 
-        <h1>AVATAR TRACKER</h1>
+        <h1>Avatar Tracker</h1>
 
-        <p>
-            ดาวน์โหลดแอปพลิเคชัน
-            Avatar Tracker
+        <p class="description">
+            ดาวน์โหลดแอป Avatar Tracker<br>
+            กดปุ่มด้านล่างเพื่อดาวน์โหลดไฟล์ APK
         </p>
 
-        <div class="version">
-            Version 1.0 | Android
-        </div>
-
-        <a class="download"
-           href="./app-debug.apk"
-           download="Avatar-Tracker.apk">
-
+        <a
+            class="download"
+            href="https://tacksuriya10-jpg.github.io/avatar-tracker-download/app-debug.apk"
+            download="Avatar-Tracker.apk"
+        >
             DOWNLOAD APK
-
         </a>
 
-        <p class="note">
-            Android Application
-            <br>
-            ดาวน์โหลดและติดตั้งบนอุปกรณ์ Android
-        </p>
+        <div class="info">
+            Android Application<br>
+            File format: APK
+        </div>
+
+        <footer>
+            Avatar Tracker © 2026
+        </footer>
 
     </div>
 
